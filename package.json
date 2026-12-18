@@ -1,0 +1,18 @@
+{
+  "name": "syn-ui",
+  "private": true,
+  "packageManager": "bun@1.4.5",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Customizable tactical game UI for Svelte 5",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "bun --filter @syn-ui/playground dev",
+    "build": "bun --filter @syn-ui/css build && bun --filter @syn-ui/svelte build && bun --filter @syn-ui/playground build",
+    "build:packages": "bun --filter @syn-ui/css build && bun --filter @syn-ui/svelte build",
+    "check": "bun --filter @syn-ui/svelte check && bun --filter @syn-ui/playground check"
+  }
+}
